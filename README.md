@@ -47,7 +47,7 @@ assets/         # Images, fonts, maps, music and sounds
 
 ## Team
 
-[@lionelrs](https://github.com/lionelrs) (Lionel Silva), [@AlexandreDFM](https://github.com/AlexandreDFM), [@cram0](https://github.com/cram0), [@Livoooo](https://github.com/Livoooo), [@frenchkiwi](https://github.com/frenchkiwi) (Raphaël Launay) and Julien Augugliaro.
+[@lionelrs](https://github.com/lionelrs) (Lionel Silva), [@AlexandreDFM](https://github.com/AlexandreDFM), [@cram0](https://github.com/cram0) (Julien Augugliaro), [@Livoooo](https://github.com/Livoooo) and [@frenchkiwi](https://github.com/frenchkiwi) (Raphaël Launay).
 
 ## License
 
